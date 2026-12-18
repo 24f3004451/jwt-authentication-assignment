@@ -1,0 +1,11 @@
+Token 1: valid
+Token 2: bad_signature
+Token 3: valid
+Token 4: expired
+Token 5: wrong_issuer
+Token 6: not_yet_valid
+Token 7: missing_exp
+Token 8: wrong_issuer
+
+Submission:
+valid bad_signature valid expired wrong_issuer not_yet_valid missing_exp wrong_issuer
