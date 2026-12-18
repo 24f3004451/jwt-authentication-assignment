@@ -1,0 +1,34 @@
+DAILY REVENUE EXTRACTION — INSTRUCTIONS FOR ANOTHER AGENT
+
+1. Read the assessment chart and the accompanying user-provided exact values.
+2. Identify the assignment ID printed below the chart title:
+   a608712a719eee49b6e8bd7a
+3. Record every date code from both weeks. Do not infer values from bar heights or rounded y-axis labels when exact values are provided.
+4. Enter the whole-dollar integer values in report.json under the "values" object:
+   D01 = 41603
+   D02 = 97184
+   D03 = 34118
+   D04 = 76351
+   D05 = 42556
+   D06 = 97918
+   D07 = 53346
+   D08 = 50221
+   D09 = 27219
+   D10 = 10275
+   D11 = 73270
+   D12 = 15587
+5. Check that all twelve keys D01-D12 are present exactly once and every value is an integer.
+6. Keep the JSON structure exactly as:
+   {
+     "assignment": "a608712a719eee49b6e8bd7a",
+     "values": {
+       "D01": 41603,
+       ...
+       "D12": 15587
+     }
+   }
+7. Do not add tokens, sign-in links, student email addresses, explanations, or extra fields to report.json.
+8. Commit report.json, README.md, and extract.txt together in the same commit.
+9. Make the GitHub repository public. Submit a permalink to report.json that uses the full commit SHA in the URL, not main/master or another branch name.
+
+The values above are the exact whole-dollar values supplied for this assessment; they are not estimates read from the chart axis.
